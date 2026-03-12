@@ -154,5 +154,8 @@ int main()
 
     cout << "Value1 : " << value1 << ", value2 : " << value2 << endl;
 
+    // Pointer is the address of the object
+    // Reference is the alternative of the object
+
     return 0;
 }
