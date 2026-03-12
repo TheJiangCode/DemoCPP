@@ -157,5 +157,7 @@ int main()
     // Pointer is the address of the object
     // Reference is the alternative of the object
 
+    // I will know the QT develop in the next stage, have a good time with you
+
     return 0;
 }
