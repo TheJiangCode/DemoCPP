@@ -158,6 +158,7 @@ int main()
     // Reference is the alternative of the object
 
     // I will know the QT develop in the next stage, have a good time with you
+    // First, study the programming language, and then study data structure
 
     return 0;
 }
